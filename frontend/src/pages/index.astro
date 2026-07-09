@@ -1,0 +1,637 @@
+---
+export const prerender = true;
+import Marketing from '../layouts/Marketing.astro';
+
+const title = 'WaveFollow — WhatsApp Automation Software for Businesses';
+const description = 'WaveFollow is a WhatsApp automation software for businesses — auto-reply, follow-up messages, and bulk messaging in one dashboard. No API required. Start free.';
+---
+<Marketing
+  title={title}
+  description={description}
+  canonical="https://wavefollow.app/"
+>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- HERO                                                    -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-hero" aria-label="Hero">
+    <div class="m-container">
+      <div class="m-split" style="gap:60px; align-items:center;">
+
+        <div>
+          <div class="m-hero-eyebrow hero-enter">
+            <span class="m-hero-eyebrow-dot" aria-hidden="true"></span>
+            WhatsApp Automation Made Simple
+          </div>
+
+          <h1 class="m-hero-h1 hero-enter-1">
+            Automate Your<br />
+            <span class="upright">WhatsApp.</span><br />
+            <em style="color:var(--m-accent);">Grow Your&nbsp;</em><span class="upright">Business.</span>
+          </h1>
+
+          <p class="m-hero-sub hero-enter-2">
+            WaveFollow handles auto-replies, follow-up messages, and bulk messaging
+            — so you can stop watching your inbox and focus on what matters.
+            Connect in minutes. No API required.
+          </p>
+
+          <div class="m-hero-actions hero-enter-3">
+            <a href="/login" class="m-btn m-btn-primary m-btn-lg">
+              Get Started Free
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#how-it-works" class="m-btn m-btn-secondary m-btn-lg">See How It Works</a>
+          </div>
+
+          <div class="m-hero-trust hero-enter-4">
+            <div class="m-hero-avatars" aria-hidden="true">
+              <span>AK</span><span>SR</span><span>PM</span>
+            </div>
+            <span>Trusted by 500+ businesses to automate their WhatsApp</span>
+          </div>
+        </div>
+
+        <!-- Mockup card -->
+        <div class="mockup-enter" aria-hidden="true">
+          <div class="m-mockup-card">
+            <div class="m-mockup-bar">
+              <div class="m-mockup-dot" style="background:#ef4444;"></div>
+              <div class="m-mockup-dot" style="background:#f59e0b;"></div>
+              <div class="m-mockup-dot" style="background:#22c55e;"></div>
+              <span style="margin-left:8px; font-family:var(--font-label); font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--m-muted);">WaveFollow</span>
+            </div>
+            <div class="m-mockup-content">
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px;">
+                <div style="background:var(--m-soft); border-radius:10px; padding:14px;">
+                  <div style="font-family:var(--font-display); font-variation-settings:'opsz' 32,'WONK' 0; font-size:26px; font-weight:800; letter-spacing:-1px; color:var(--m-ink);" data-counter="142">142</div>
+                  <div style="font-size:11px; color:var(--m-muted); margin-top:2px;">Messages today</div>
+                </div>
+                <div style="background:var(--m-soft); border-radius:10px; padding:14px;">
+                  <div style="font-family:var(--font-display); font-variation-settings:'opsz' 32,'WONK' 0; font-size:26px; font-weight:800; letter-spacing:-1px; color:var(--m-ink);">38/50</div>
+                  <div style="font-size:11px; color:var(--m-muted); margin-top:2px;">Bulk sent today</div>
+                </div>
+              </div>
+              <div style="display:flex; flex-direction:column; gap:7px;">
+                {[
+                  { label: 'Auto-Reply', color: '#22c55e', bg: '#dcfce7', status: 'ON' },
+                  { label: 'Follow-Up · 14 days', color: '#22c55e', bg: '#dcfce7', status: 'ON' },
+                  { label: 'Bulk Messaging', color: '#ea580c', bg: '#ffedd5', status: '50/day' },
+                ].map(row => (
+                  <div style={`display:flex; align-items:center; justify-content:space-between; padding:9px 12px; background:var(--m-soft); border-radius:8px;`}>
+                    <div style="display:flex; align-items:center; gap:7px;">
+                      <div style={`width:7px; height:7px; border-radius:50%; background:${row.color};`}></div>
+                      <span style="font-size:12px; font-weight:500; color:var(--m-ink);">{row.label}</span>
+                    </div>
+                    <span style={`font-size:11px; color:${row.color}; background:${row.bg}; padding:2px 8px; border-radius:20px; font-weight:600;`}>{row.status}</span>
+                  </div>
+                ))}
+              </div>
+              <!-- Mini progress bar -->
+              <div style="margin-top:14px;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
+                  <span style="font-size:10px; color:var(--m-muted); font-family:var(--font-label); text-transform:uppercase; letter-spacing:0.08em;">Bulk progress</span>
+                  <span style="font-size:10px; color:var(--m-muted);">76%</span>
+                </div>
+                <div style="height:4px; background:var(--m-hairline); border-radius:4px; overflow:hidden;">
+                  <div style="height:100%; width:76%; background:var(--m-accent); border-radius:4px;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.m-split -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- STATS                                                   -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section-sm" aria-label="Statistics">
+    <div class="m-container">
+      <div class="m-stats" data-reveal role="list">
+        <div class="m-stat" role="listitem">
+          <div class="m-stat-num" data-counter="500" data-suffix="+">500+</div>
+          <div class="m-stat-label">Businesses using WaveFollow</div>
+        </div>
+        <div class="m-stat" role="listitem">
+          <div class="m-stat-num" data-counter="2" data-suffix="M+">2M+</div>
+          <div class="m-stat-label">WhatsApp messages automated</div>
+        </div>
+        <div class="m-stat" role="listitem">
+          <div class="m-stat-num" data-counter="98" data-suffix="%">98%</div>
+          <div class="m-stat-label">Average message open rate</div>
+        </div>
+        <div class="m-stat" role="listitem">
+          <div class="m-stat-num" data-counter="14" data-suffix="x">14x</div>
+          <div class="m-stat-label">More replies than email</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- FEATURES                                               -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section m-section-gray" id="features" aria-labelledby="features-heading">
+    <div class="m-container">
+      <div style="text-align:center; margin-bottom:60px;" data-reveal>
+        <span class="m-section-label">Core Features</span>
+        <h2 class="m-section-h2 m-section-h2-center" id="features-heading">
+          Everything you need to<br />automate WhatsApp
+        </h2>
+        <p class="m-section-body m-section-body-center" style="margin-bottom:0;">
+          Three powerful modules that work together — run each one independently
+          or combine them for a fully automated WhatsApp presence.
+        </p>
+      </div>
+
+      <div class="m-grid-3" data-stagger>
+        <article class="m-card" data-reveal data-delay="1">
+          <div class="m-card-icon m-card-icon-green" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a7d42" stroke-width="2" stroke-linecap="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Auto-Reply</h3>
+          <p class="m-card-body">
+            Instantly greet every new contact with a personalized welcome — text, image, audio,
+            or video. A two-tier system sends your fixed reply first, then activates keyword-triggered
+            responses for questions like pricing, location, or availability.
+          </p>
+        </article>
+
+        <article class="m-card" data-reveal data-delay="2">
+          <div class="m-card-icon m-card-icon-blue" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12,6 12,12 16,14"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Follow-Up Messages</h3>
+          <p class="m-card-body">
+            80% of sales need at least five follow-ups — most businesses stop at one.
+            WaveFollow sends a follow-up after configurable days of silence, resets
+            the timer when the contact replies, and keeps your pipeline warm on autopilot.
+          </p>
+        </article>
+
+        <article class="m-card" data-reveal data-delay="3">
+          <div class="m-card-icon m-card-icon-orange" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Bulk Messaging</h3>
+          <p class="m-card-body">
+            Upload contacts via CSV or Excel, set a daily sending limit, and WaveFollow
+            drips messages at a randomized human pace. Smart ordering and random delays
+            protect your account while reaching your entire list efficiently.
+          </p>
+        </article>
+      </div>
+
+      <div class="m-grid-3" style="margin-top:18px;">
+        <div class="m-card-white" data-reveal data-delay="1">
+          <div class="m-card-icon m-card-icon-violet" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Multi-Account Dashboard</h3>
+          <p class="m-card-body">Manage up to 15 WhatsApp accounts from one dashboard. Perfect for agencies and multi-line businesses.</p>
+        </div>
+
+        <div class="m-card-white" data-reveal data-delay="2">
+          <div class="m-card-icon m-card-icon-green" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a7d42" stroke-width="2" stroke-linecap="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Rich Media Support</h3>
+          <p class="m-card-body">Send images, audio, and video in any automation type. Upload once — reuse across all features.</p>
+        </div>
+
+        <div class="m-card-white" data-reveal data-delay="3">
+          <div class="m-card-icon m-card-icon-gold" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#92700a" stroke-width="2" stroke-linecap="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3 class="m-card-title">Live Analytics</h3>
+          <p class="m-card-body">Track messages sent, bulk progress, follow-up eligibility, and queue depth in real time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- HOW IT WORKS                                           -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section" id="how-it-works" aria-labelledby="how-heading">
+    <div class="m-container">
+      <div style="text-align:center; margin-bottom:68px;" data-reveal>
+        <span class="m-section-label">Simple Setup</span>
+        <h2 class="m-section-h2 m-section-h2-center" id="how-heading">
+          Up and running<br />in 3 steps
+        </h2>
+        <p class="m-section-body m-section-body-center" style="margin-bottom:0;">
+          No API approval. No per-message fees. No technical skills needed.
+        </p>
+      </div>
+
+      <div class="m-steps">
+        <div class="m-step" data-reveal data-delay="1">
+          <div class="m-step-num" aria-hidden="true">1</div>
+          <h3 class="m-step-title">Connect Your WhatsApp</h3>
+          <p class="m-step-body">
+            Scan a QR code or enter a pairing code from your dashboard.
+            Your account is live in under 30 seconds — no app installs,
+            no third-party approval processes.
+          </p>
+        </div>
+        <div class="m-step" data-reveal data-delay="2">
+          <div class="m-step-num" aria-hidden="true">2</div>
+          <h3 class="m-step-title">Configure Your Automation</h3>
+          <p class="m-step-body">
+            Set your welcome message (with optional media), add keyword rules,
+            configure a follow-up delay, and upload your bulk contact list via CSV or Excel.
+          </p>
+        </div>
+        <div class="m-step" data-reveal data-delay="3">
+          <div class="m-step-num" aria-hidden="true">3</div>
+          <h3 class="m-step-title">Let WaveFollow Work</h3>
+          <p class="m-step-body">
+            Enable your features and walk away. WaveFollow runs 24/7 — replying
+            to new contacts, following up on silent leads, and dripping bulk messages
+            at a natural human pace.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- SEO CONTENT (600 words)                                -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section m-section-gray" aria-labelledby="about-wf-heading">
+    <div class="m-container">
+      <div class="m-split" style="align-items:start; gap:72px;">
+        <div class="m-prose" data-reveal>
+          <span class="m-section-label">Why WaveFollow</span>
+          <h2 id="about-wf-heading" class="m-section-h2" style="max-width:100%; margin-top:10px; margin-bottom:24px;">
+            The complete WhatsApp automation software for growing businesses
+          </h2>
+
+          <p>
+            <strong>WaveFollow</strong> is a multi-tenant WhatsApp automation software designed
+            for businesses that want to scale customer communication without adding headcount.
+            Whether you are a local retailer, real estate agency, digital marketing firm, or
+            e-commerce brand, WaveFollow puts a complete WhatsApp automation workflow in one
+            intuitive dashboard.
+          </p>
+
+          <h3>What is WhatsApp Automation Software?</h3>
+          <p>
+            WhatsApp automation software automatically sends messages, responds to inquiries,
+            and follows up with leads — without any manual effort. Instead of a team member
+            watching the inbox all day, the software handles routine tasks: greeting new contacts,
+            answering common questions, re-engaging silent leads, and sending bulk promotional
+            messages to your contact list.
+          </p>
+          <p>
+            WhatsApp has a <strong>98% message open rate</strong> — far higher than email's
+            20–25% average. Businesses that use WhatsApp automation software see significantly
+            higher response rates, faster customer service resolution, and more consistent lead
+            nurturing, all without adding staff.
+          </p>
+
+          <h3>Two-Tier Auto-Reply Logic</h3>
+          <p>
+            WaveFollow's auto-reply uses a smart two-tier system. When a contact messages your
+            WhatsApp number for the first time, they receive your configured welcome message —
+            text, image, audio, or video. After that first interaction, keyword rules activate.
+            If the contact asks about "price", "hours", or any keyword you've set, they receive
+            the matching reply instantly. If nothing matches, the system stays silent — no
+            irrelevant spam.
+          </p>
+
+          <h3>Follow-Up Automation That Recovers Lost Sales</h3>
+          <p>
+            Most businesses lose sales simply because they forget to follow up. WaveFollow
+            eliminates this entirely. The system monitors every conversation and sends a
+            follow-up message after a configurable period of silence — default is 14 days.
+            When the contact replies, the timer resets automatically to prevent duplicate sends.
+          </p>
+
+          <h3>Bulk WhatsApp Messaging That Looks Human</h3>
+          <p>
+            WaveFollow's bulk engine imports contacts from CSV or Excel, respects your
+            daily sending cap, and delivers messages at a randomized, human-like pace with
+            3–12 second delays between sends. Contacts are selected in random order — avoiding
+            sequential patterns that trigger account restrictions. You set the limit; WaveFollow
+            stays within it.
+          </p>
+
+          <h3>Multi-Account Management</h3>
+          <p>
+            WaveFollow supports multiple WhatsApp accounts per client — essential for agencies
+            managing several business numbers, franchises with regional contacts, or companies
+            with dedicated lines per product category. Each account has independent settings,
+            contact lists, and automation rules. No API registration required — connect via
+            QR code or pairing code and you're live in seconds.
+          </p>
+        </div>
+
+        <!-- Visual sidebar -->
+        <div data-reveal data-delay="2" style="position:sticky; top:88px;">
+          <div class="m-card" style="margin-bottom:16px;">
+            <span class="m-section-label" style="margin-bottom:12px;">Quick facts</span>
+            <div style="display:flex; flex-direction:column; gap:14px; margin-top:12px;">
+              {[
+                { label: 'Setup time', value: '< 10 min' },
+                { label: 'Accounts per client', value: 'Up to 15' },
+                { label: 'Media types', value: 'Text · Image · Audio · Video' },
+                { label: 'Contact import', value: 'CSV & Excel (.xlsx)' },
+                { label: 'Daily limit', value: 'You set it (1–200)' },
+                { label: 'Uptime', value: '99.9%' },
+              ].map(f => (
+                <div style="display:flex; justify-content:space-between; gap:16px; padding-bottom:12px; border-bottom:1px solid var(--m-hairline-soft);">
+                  <span style="font-size:13px; color:var(--m-muted);">{f.label}</span>
+                  <span style="font-size:13px; font-weight:600; color:var(--m-ink); text-align:right;">{f.value}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:7px;">
+            {['No API needed','Media support','Multi-account','CSV import','Daily limits','Keyword rules'].map(b => (
+              <span style="background:var(--m-canvas); border:1px solid var(--m-hairline); border-radius:20px; padding:6px 13px; font-size:12.5px; font-weight:500; color:var(--m-body);">✓ {b}</span>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- TESTIMONIALS                                            -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section" aria-labelledby="testimonials-heading">
+    <div class="m-container">
+      <div style="text-align:center; margin-bottom:52px;" data-reveal>
+        <span class="m-section-label">Customers</span>
+        <h2 class="m-section-h2 m-section-h2-center" id="testimonials-heading">
+          Businesses love WaveFollow
+        </h2>
+      </div>
+
+      <div class="m-testimonial-grid">
+        <div class="m-testimonial-card" data-reveal data-delay="1">
+          <div class="m-testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="m-testimonial-quote">
+            "WaveFollow transformed how we handle WhatsApp inquiries. Our auto-reply
+            runs 24/7 and the follow-up system recovered leads we would have lost.
+            Setup took under 10 minutes."
+          </p>
+          <div class="m-testimonial-author">
+            <div class="m-testimonial-avatar" style="background:#c6eddb;" aria-hidden="true">AK</div>
+            <div>
+              <div class="m-testimonial-name">Arjun K.</div>
+              <div class="m-testimonial-role">Real Estate Agency, Mumbai</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-testimonial-card" data-reveal data-delay="2">
+          <div class="m-testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="m-testimonial-quote">
+            "I manage 5 WhatsApp accounts for different clients. WaveFollow lets me
+            control everything from one dashboard. The bulk messaging with daily limits
+            is exactly what we needed."
+          </p>
+          <div class="m-testimonial-author">
+            <div class="m-testimonial-avatar" style="background:#c9dff7;" aria-hidden="true">SR</div>
+            <div>
+              <div class="m-testimonial-name">Sara R.</div>
+              <div class="m-testimonial-role">Digital Marketing Agency</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="m-testimonial-card" data-reveal data-delay="3">
+          <div class="m-testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="m-testimonial-quote">
+            "Customers ask about our menu and get an instant reply with the photo menu.
+            Our response time went from hours to seconds. The keyword system is brilliant."
+          </p>
+          <div class="m-testimonial-author">
+            <div class="m-testimonial-avatar" style="background:#f4d4c8;" aria-hidden="true">PM</div>
+            <div>
+              <div class="m-testimonial-name">Priya M.</div>
+              <div class="m-testimonial-role">Restaurant Owner, Delhi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- FAQ                                                     -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section m-section-gray" id="faq" aria-labelledby="faq-heading">
+    <div class="m-container">
+      <div style="text-align:center; margin-bottom:52px;" data-reveal>
+        <span class="m-section-label">FAQ</span>
+        <h2 class="m-section-h2 m-section-h2-center" id="faq-heading">
+          Frequently asked questions
+        </h2>
+        <p class="m-section-body m-section-body-center" style="margin-bottom:0;">
+          Everything you need to know about WaveFollow WhatsApp automation software.
+        </p>
+      </div>
+
+      <div class="m-faq-list" style="max-width:780px; margin:0 auto;" data-reveal role="list">
+
+        {[
+          {
+            q: 'What is WhatsApp automation software?',
+            a: 'WhatsApp automation software lets your business automatically send messages, respond to inquiries, and follow up with leads — without manual effort. WaveFollow covers all three use cases: auto-reply, follow-up messages, and bulk messaging in one dashboard.'
+          },
+          {
+            q: 'How does WaveFollow\'s auto-reply work?',
+            a: 'WaveFollow uses a two-tier system. New contacts receive your configured welcome message automatically (text, image, audio, or video). After that, keyword rules activate — if the contact types "price" or "hours", they get the matching reply instantly. If no keyword matches, the system stays silent.'
+          },
+          {
+            q: 'What is a WhatsApp follow-up message?',
+            a: 'A follow-up message is sent automatically to a contact who has gone quiet after a previous conversation. You set the silence period (default: 14 days). When the contact replies, the timer resets — so they won\'t receive duplicate follow-ups.'
+          },
+          {
+            q: 'How does WhatsApp bulk messaging work in WaveFollow?',
+            a: 'Upload contacts via CSV or Excel, set a daily limit (e.g. 30 or 50), and WaveFollow sends messages throughout the day with random delays between each send. Contacts are selected randomly to avoid detectable sequential patterns. When the daily cap is reached, sending pauses until the next day.'
+          },
+          {
+            q: 'Can I connect multiple WhatsApp accounts?',
+            a: 'Yes. WaveFollow supports up to 15 WhatsApp accounts per client, all managed from a single dashboard. Each account has its own independent configuration — separate auto-reply settings, keyword rules, follow-up messages, and bulk contact lists.'
+          },
+          {
+            q: 'Is WaveFollow safe to use for my WhatsApp account?',
+            a: 'WaveFollow sends messages with randomized 3–12 second delays and random contact selection to mimic natural human behavior. Daily limits give you full control over volume. That said, any automation tool carries inherent risk — we recommend conservative limits and only messaging contacts who opted in.'
+          },
+          {
+            q: 'What file types can I send with WaveFollow?',
+            a: 'WaveFollow supports text messages, images (JPEG, PNG), audio files (MP3, OGG), and video (MP4) in all automation types. Media is stored on Cloudinary\'s CDN and delivered alongside your messages — no file size limits on your server.'
+          },
+          {
+            q: 'Do I need the WhatsApp Business API?',
+            a: 'No. WaveFollow connects to your existing WhatsApp number via QR code or pairing code — no Meta API approval, no template submission, and no per-message fees. You\'re live in under 10 minutes.'
+          },
+          {
+            q: 'How many messages can I send per day?',
+            a: 'For bulk messaging, you set your own daily limit from 1 to 200 messages per account. The default is 30/day. Auto-reply and follow-up messages are triggered in real time and don\'t count toward your bulk limit.'
+          },
+          {
+            q: 'How do I import contacts for bulk messaging?',
+            a: 'Upload a CSV or Excel (.xlsx / .xls) file with phone numbers and optional names. WaveFollow processes the file, skips duplicates automatically, and shows how many contacts were imported vs. skipped. You can also add individual contacts from the dashboard.'
+          },
+        ].map(item => (
+          <details class="m-faq-item" role="listitem">
+            <summary>
+              {item.q}
+              <svg class="m-faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="m-faq-body">
+              <div class="m-faq-answer">
+                <p>{item.a}</p>
+              </div>
+            </div>
+          </details>
+        ))}
+
+      </div>
+
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is WhatsApp automation software?", "acceptedAnswer": { "@type": "Answer", "text": "WhatsApp automation software lets your business automatically send messages, respond to inquiries, and follow up with leads. WaveFollow covers auto-reply, follow-up messages, and bulk messaging." } },
+          { "@type": "Question", "name": "Do I need the WhatsApp Business API?", "acceptedAnswer": { "@type": "Answer", "text": "No. WaveFollow connects to your existing WhatsApp number via QR code or pairing code — no API approval, no template submission, and no per-message fees." } },
+          { "@type": "Question", "name": "Can I connect multiple WhatsApp accounts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. WaveFollow supports up to 15 WhatsApp accounts per client, all managed from a single dashboard with independent settings per account." } },
+          { "@type": "Question", "name": "How many messages can I send per day?", "acceptedAnswer": { "@type": "Answer", "text": "For bulk messaging, you set your own daily limit from 1 to 200 messages per account. Auto-reply and follow-up messages are triggered in real time and don't count toward your bulk limit." } },
+        ]
+      })} />
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- CTA                                                     -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section class="m-section" aria-label="Get started">
+    <div class="m-container">
+      <div class="m-cta-band" data-reveal>
+        <div class="m-cta-band-inner">
+          <span class="m-section-label" style="color:rgba(255,255,255,0.5);">Get Started Today</span>
+          <h2 class="m-cta-h2">Ready to automate<br />your WhatsApp?</h2>
+          <p style="font-size:17px; color:rgba(255,255,255,0.7); max-width:440px; margin:0 auto 36px; line-height:1.6;">
+            Join 500+ businesses saving hours every day — and never missing
+            a customer message again.
+          </p>
+          <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+            <a href="/login" class="m-btn m-btn-light m-btn-lg">
+              Start for Free
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="/contact" class="m-btn m-btn-ghost-light m-btn-lg">Talk to Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Marketing>
+
+<!-- ═══════════════════════════════════════════════════════
+     ANIMATION SCRIPT
+     ═══════════════════════════════════════════════════════ -->
+<script>
+(function() {
+  // ── Scroll reveal ──────────────────────────────────────
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if (revealEls.length) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  }
+
+  // ── Fade-only reveal ──────────────────────────────────
+  const fadeEls = document.querySelectorAll('[data-reveal-fade]');
+  if (fadeEls.length) {
+    const io2 = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io2.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    fadeEls.forEach(el => io2.observe(el));
+  }
+
+  // ── Stat counter ──────────────────────────────────────
+  const counters = document.querySelectorAll('[data-counter]');
+  if (counters.length) {
+    const counterIO = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target as HTMLElement;
+        const target = parseInt(el.dataset.counter || '0', 10);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1200;
+        const start = performance.now();
+
+        function step(now: number) {
+          const progress = Math.min((now - start) / duration, 1);
+          // ease-out cubic
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.round(eased * target);
+          el.textContent = current + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+
+        requestAnimationFrame(step);
+        counterIO.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => counterIO.observe(el));
+  }
+
+  // ── FAQ smooth height (details polyfill for older browsers) ──
+  // The CSS grid trick already handles this in modern browsers.
+  // This adds a tiny JS fallback for browsers that can't animate details.
+  document.querySelectorAll('.m-faq-item').forEach(details => {
+    details.addEventListener('toggle', () => {
+      // Re-trigger layout for browsers that need it
+      (details as HTMLElement).style.overflow = 'hidden';
+    });
+  });
+
+})();
+</script>

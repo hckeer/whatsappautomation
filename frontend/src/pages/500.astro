@@ -1,0 +1,42 @@
+---
+export const prerender = true;
+import Marketing from '../layouts/Marketing.astro';
+---
+<Marketing
+  title="Server Error (500)"
+  description="Something went wrong on our end. The WaveFollow team has been notified."
+  canonical="https://wavefollow.app/500"
+  noIndex={true}
+>
+  <div class="m-error">
+    <div>
+      <div class="m-error-code" aria-hidden="true">500</div>
+      <h1 class="m-error-h1">Something went wrong</h1>
+      <p class="m-error-sub">
+        We're experiencing a server issue. Our team has been notified and
+        is working on a fix. Please try again in a few minutes.
+      </p>
+      <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+        <a href="/" class="m-btn m-btn-primary m-btn-lg">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+          Go Home
+        </a>
+        <a href="/contact" class="m-btn m-btn-secondary m-btn-lg">Report Issue</a>
+      </div>
+
+      <div style="margin-top:48px;">
+        <div style="display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:#f5f5f5; border-radius:8px; font-size:13px; color:#6b7280;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          Error reference: 500 — Internal Server Error
+        </div>
+      </div>
+    </div>
+  </div>
+</Marketing>

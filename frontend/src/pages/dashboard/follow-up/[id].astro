@@ -1,0 +1,13 @@
+---
+export const prerender = false;
+import Dashboard from '../../../layouts/Dashboard.astro';
+import FollowUpForm from '../../../components/FollowUpForm';
+
+const { id } = Astro.params;
+---
+<Dashboard title="Follow-Up — WA Bot">
+  <h1 style="margin: 0 0 24px; font-size: 24px; font-weight: 600; letter-spacing: -0.5px;">
+    Follow-Up — Account {id}
+  </h1>
+  <FollowUpForm accountId={Number(id)} client:load />
+</Dashboard>

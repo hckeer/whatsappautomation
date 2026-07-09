@@ -1,0 +1,13 @@
+---
+export const prerender = false;
+import Dashboard from '../../../layouts/Dashboard.astro';
+import BulkPanel from '../../../components/BulkPanel';
+
+const { id } = Astro.params;
+---
+<Dashboard title="Bulk Messaging — WA Bot">
+  <h1 style="margin: 0 0 24px; font-size: 24px; font-weight: 600; letter-spacing: -0.5px;">
+    Bulk Messaging — Account {id}
+  </h1>
+  <BulkPanel accountId={Number(id)} client:load />
+</Dashboard>

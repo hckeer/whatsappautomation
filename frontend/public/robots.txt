@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block dashboard and API routes from crawling
+Disallow: /dashboard/
+Disallow: /api/
+
+# Block error pages
+Disallow: /404
+Disallow: /500
+
+Sitemap: https://wavefollow.app/sitemap.xml

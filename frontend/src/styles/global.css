@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  /* Static design tokens */
+  --color-grad-violet:  #6a4cf5;
+  --color-grad-magenta: #d44df0;
+  --color-grad-orange:  #ff7a3d;
+  --color-grad-coral:   #ff5577;
+
+  --font-body: "Inter", sans-serif;
+
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   14px;
+  --radius-xl:   20px;
+  --radius-pill: 100px;
+}
+
+/* ─── Runtime theme variables ─────────────────────────────────────── */
+:root {
+  --bg:             #0B0C14;
+  --surface:        #13141F;
+  --surface-raised: #1C1D2C;
+  --border:         #252640;
+  --border-hover:   #353660;
+  --text:           #EEF0FF;
+  --text-muted:     #7B7DA0;
+  --accent:         #0099FF;
+  --accent-dim:     rgba(0, 153, 255, 0.12);
+  --danger:         #ef4444;
+  --success:        #22c55e;
+  --wa-green:       #25D366;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg:             #EEF1F8;
+  --surface:        #FFFFFF;
+  --surface-raised: #F5F7FD;
+  --border:         #DDE3F2;
+  --border-hover:   #C2CCE4;
+  --text:           #0C0E1D;
+  --text-muted:     #6570A0;
+  --accent:         #0077CC;
+  --accent-dim:     rgba(0, 119, 204, 0.08);
+  color-scheme: light;
+}
+
+/* ─── Base ────────────────────────────────────────────────────────── */
+html {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* ─── Status dot (signature: WhatsApp-green pulse) ────────────────── */
+@keyframes wa-pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.25); }
+  50%       { opacity: 0.7; box-shadow: 0 0 0 4px rgba(37, 211, 102, 0.1); }
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.status-dot.connected    { background: var(--wa-green); animation: wa-pulse 2.2s ease-in-out infinite; }
+.status-dot.disconnected { background: var(--text-muted); }
+.status-dot.pending      { background: #ff7a3d; }
+.status-dot.banned       { background: var(--danger); }
+
+/* ─── Buttons ─────────────────────────────────────────────────────── */
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.14px;
+  border-radius: var(--radius-pill);
+  padding: 9px 18px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: opacity 0.15s, transform 0.1s;
+}
+.btn-primary:hover    { opacity: 0.88; }
+.btn-primary:active   { transform: scale(0.97); }
+.btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.btn-secondary {
+  background-color: var(--surface-raised);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.14px;
+  border-radius: var(--radius-pill);
+  padding: 9px 18px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.btn-secondary:hover {
+  background-color: var(--border);
+  border-color: var(--border-hover);
+}
+
+.btn-ghost {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.1s, background-color 0.1s;
+}
+.btn-ghost:hover {
+  color: var(--text);
+  background-color: var(--surface-raised);
+}
+
+/* ─── Inputs ──────────────────────────────────────────────────────── */
+.input-field {
+  background-color: var(--surface);
+  color: var(--text);
+  font-size: 15px;
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  outline: none;
+  width: 100%;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input-field::placeholder { color: var(--text-muted); }
+.input-field:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+select.input-field {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237B7DA0' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+textarea.input-field {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ─── Cards ───────────────────────────────────────────────────────── */
+.card {
+  background-color: var(--surface);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  border: 1px solid var(--border);
+}
+
+.card-featured {
+  background-color: var(--surface-raised);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  border: 1px solid var(--border);
+}
+
+/* ─── Badges ──────────────────────────────────────────────────────── */
+.badge-on {
+  background-color: rgba(37, 211, 102, 0.12);
+  color: var(--wa-green);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: var(--radius-xs);
+  padding: 3px 8px;
+  display: inline-block;
+}
+.badge-off {
+  background-color: var(--surface-raised);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: var(--radius-xs);
+  padding: 3px 8px;
+  display: inline-block;
+}
+.badge-pending {
+  background-color: rgba(255, 122, 61, 0.12);
+  color: #ff7a3d;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: var(--radius-xs);
+  padding: 3px 8px;
+  display: inline-block;
+}
+
+/* ─── Sidebar nav links ────────────────────────────────────────────── */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 450;
+  text-decoration: none;
+  border-radius: var(--radius-lg);
+  margin: 1px 10px;
+  transition: background-color 0.12s, color 0.12s;
+}
+.sidebar-link:hover {
+  background-color: var(--surface-raised);
+  color: var(--text);
+}
+.sidebar-link.active {
+  background-color: var(--accent-dim);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* ─── Section label ───────────────────────────────────────────────── */
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}

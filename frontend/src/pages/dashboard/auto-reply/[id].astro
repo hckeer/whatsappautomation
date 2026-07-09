@@ -1,0 +1,13 @@
+---
+export const prerender = false;
+import Dashboard from '../../../layouts/Dashboard.astro';
+import AutoReplyPanel from '../../../components/AutoReplyPanel';
+
+const { id } = Astro.params;
+---
+<Dashboard title="Auto-Reply — WA Bot">
+  <h1 style="margin: 0 0 24px; font-size: 24px; font-weight: 600; letter-spacing: -0.5px;">
+    Auto-Reply — Account {id}
+  </h1>
+  <AutoReplyPanel accountId={Number(id)} client:load />
+</Dashboard>
